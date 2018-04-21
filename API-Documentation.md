@@ -1,6 +1,6 @@
 # API Documentation
 
-## /add-user
+## /add-user - POST
 Checks if a user exists, if not it will create one
 ### Sample JSON request body:
 ```json
@@ -32,7 +32,7 @@ Checks if a user exists, if not it will create one
 }
 ```
 
-## /verify-user
+## /verify-user - POST
 Returns the user's corresponding access token. An access token is needed for various actions on the web app.
 ### Example JSON request body
 ```json
