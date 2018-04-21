@@ -49,8 +49,8 @@ Returns the user's corresponding access token. An access token is needed for var
 ```
 
 ## /event/list- POST, GET
-Returns a list of events
-GET - Unbiased list
+Returns a list of events \n
+GET - Unbiased list \n
 POST - Filtered by personal traits
 ### Example JSON request body (POST)
 ```json
