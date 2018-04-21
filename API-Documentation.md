@@ -78,6 +78,7 @@ POST - Filtered by personal traits
 
 ## /event/get/{id} - GET
 Will return detailed information for a particular event, given the event id.
+### Sample Response
 ```json
 {
     "description": string,
