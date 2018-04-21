@@ -90,3 +90,41 @@ Will return detailed information for a particular event, given the event id.
     "_id": string
 }
 ```
+
+## /person/events/get - POST
+Will return a list of saved events for the current person/
+### Example JSON request body
+```json
+{
+    "_id": string
+}
+```
+### Sample Response
+```json
+[
+    {
+        "event-id": string
+    }
+]
+```
+
+## /person/events/save - POST
+Will save an event under a persons name
+### Example JSON request body
+```json
+{
+    "_id" string,
+    "event": {
+        "event-id": string
+    }
+}
+```
+### Sample Response
+It will return an array of saved groups
+```json
+[
+    {
+        "event-id": string
+    }
+]
+```
