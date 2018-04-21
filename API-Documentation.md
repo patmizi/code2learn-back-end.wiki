@@ -47,3 +47,29 @@ Returns the user's corresponding access token. An access token is needed for var
     "token": string
 }
 ```
+
+## /get-events - POST
+Returns a list of events
+### Example JSON request body
+```json
+{
+    "_id": string,
+    "from_date": string,
+    "to_date": string
+}
+```
+
+### Sample Response
+```json
+[
+    {
+        "description": string,
+        "title": string,
+        "date_end": string,
+        "date_start": string,
+        "host": string,
+        "location": string,
+        "_id": string
+    }
+]
+```
