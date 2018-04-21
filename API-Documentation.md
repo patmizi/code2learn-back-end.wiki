@@ -48,9 +48,11 @@ Returns the user's corresponding access token. An access token is needed for var
 }
 ```
 
-## /get-events - POST
+## /event/list- POST, GET
 Returns a list of events
-### Example JSON request body
+GET - Unbiased list
+POST - Filtered by personal traits
+### Example JSON request body (POST)
 ```json
 {
     "_id": string,
@@ -72,4 +74,18 @@ Returns a list of events
         "_id": string
     }
 ]
+```
+
+## /event/get/{id} - GET
+Will return detailed information for a particular event, given the event id.
+```json
+{
+    "description": string,
+    "title": string,
+    "date_end": string,
+    "date_start": string,
+    "host": string,
+    "location": string,
+    "_id": string
+}
 ```
