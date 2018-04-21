@@ -1,0 +1,49 @@
+# API Documentation
+
+## /add-user
+Checks if a user exists, if not it will create one
+### Sample JSON request body:
+```json
+{
+  "username": "string",
+  "password": "string",
+  "traits": {
+    "category_1": int,
+    "category_2": int,
+    "category_3": int,
+    "category_4": int,
+    "category_5": int
+  }
+}
+```
+### Sample Response
+```json
+{
+  "username": "string",
+  "password": "string",
+  "traits": {
+    "category_1": int,
+    "category_2": int,
+    "category_3": int,
+    "category_4": int,
+    "category_5": int
+  },
+  "_id": "string"
+}
+```
+
+## /verify-user
+Returns the user's corresponding access token
+### Example JSON request body
+```json
+{
+    "username": "string",
+    "password": "string"
+}
+```
+### Sample Response
+```json
+{
+    "token": "string"
+}
+```
