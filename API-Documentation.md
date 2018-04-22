@@ -128,3 +128,49 @@ It will return an array of saved groups
     }
 ]
 ```
+## /person/groups/list - POST
+Will make a list of groups that the user has been matched with for events, given personid.
+### Example JSON request body
+```json
+{
+    "_id": string
+}
+```
+### Sample Response
+```json
+{
+        "_id": string,
+        "event": {
+            "description": string,
+            "title": string,
+            "date_end": string,
+            "date_start": string,
+            "host": string,
+            "location": string,
+            "attributes": Array,
+            "_id": string
+        },
+        "members": [
+            {
+                "traits": Object
+                "_id": string,
+                "last_logged_in": string,
+                "first_name": string,
+                "last_name": string
+            }
+        ]
+},
+```
+## /person/group/join - POST
+Puts the user in matchmaking mode for the specified event.
+### Example JSON request body
+```json
+{
+    "person-id": string,
+    "event-id": string
+}
+```
+### Sample Response
+```json
+null
+```
