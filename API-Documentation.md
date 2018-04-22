@@ -188,25 +188,26 @@ null
 Gets the information for a particular group, given the event group 
 ### Sample Response
 ```json
-        "_id": string,
-        "event": {
-            "description": string,
-            "title": string,
-            "date_end": string,
-            "date_start": string,
-            "host": string,
-            "location": string,
-            "attributes": Array,
-            "_id": string
-        },
-        "members": [
-            {
-                "traits": Object
-                "_id": string,
-                "last_logged_in": string,
-                "first_name": string,
-                "last_name": string
-            }
-        ]
-    }
+{
+    "_id": string,
+    "event": {
+        "description": string,
+        "title": string,
+        "date_end": string,
+        "date_start": string,
+        "host": string,
+        "location": string,
+        "attributes": Array,
+        "_id": string
+     },
+     "members": [
+        {
+            "traits": Object
+            "_id": string,
+            "last_logged_in": string,
+            "first_name": string,
+            "last_name": string
+         }
+     ]
+}
 ```
