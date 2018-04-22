@@ -123,8 +123,16 @@ Will save an event under a persons name
 It will return an array of saved groups
 ```json
 [
-    {
-        "event-id": string
+    }
+        "description": string,
+        "title": string,
+         "url": string,
+         "date_end": string,
+         "date_start": string,
+         "host": string,
+         "location": string,
+         "_id": string,
+         "image": string
     }
 ]
 ```
