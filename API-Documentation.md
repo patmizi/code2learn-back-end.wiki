@@ -211,3 +211,21 @@ Gets the information for a particular group, given the event group
      ]
 }
 ```
+## /person/queue/list - POST
+Get the queue status of the individual
+### Example JSON request body
+```json
+{
+    "_id": string
+}
+```
+### Sample Response
+```json
+[
+    {
+        "_id": string, - queue-id
+        "event-id": string,
+        "person-id": string
+    }
+]
+```
