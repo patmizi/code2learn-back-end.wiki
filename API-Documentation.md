@@ -146,7 +146,8 @@ Will make a list of groups that the user has been matched with for events, given
 ```
 ### Sample Response
 ```json
-{
+[
+    {
         "_id": string,
         "event": {
             "description": string,
@@ -167,7 +168,8 @@ Will make a list of groups that the user has been matched with for events, given
                 "last_name": string
             }
         ]
-},
+    }
+]
 ```
 ## /person/group/join - POST
 Puts the user in matchmaking mode for the specified event.
@@ -181,4 +183,30 @@ Puts the user in matchmaking mode for the specified event.
 ### Sample Response
 ```json
 null
+```
+## /person/groups/get/{id} - GET
+Gets the information for a particular group, given the event group 
+### Sample Response
+```json
+        "_id": string,
+        "event": {
+            "description": string,
+            "title": string,
+            "date_end": string,
+            "date_start": string,
+            "host": string,
+            "location": string,
+            "attributes": Array,
+            "_id": string
+        },
+        "members": [
+            {
+                "traits": Object
+                "_id": string,
+                "last_logged_in": string,
+                "first_name": string,
+                "last_name": string
+            }
+        ]
+    }
 ```
