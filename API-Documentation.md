@@ -229,3 +229,17 @@ Get the queue status of the individual
     }
 ]
 ```
+
+## /person/queue/remove - POST
+Removed a person from a queue, given an event and person id
+### Example JSON request body
+```json
+{
+    "_id": string,
+    "event-id": string
+}
+```
+### Sample Response
+```json
+null
+```
