@@ -161,7 +161,7 @@ Will make a list of groups that the user has been matched with for events, given
         },
         "members": [
             {
-                "traits": Object
+                "traits": Object,
                 "_id": string,
                 "last_logged_in": string,
                 "first_name": string,
@@ -202,7 +202,7 @@ Gets the information for a particular group, given the event group
      },
      "members": [
         {
-            "traits": Object
+            "traits": Object,
             "_id": string,
             "last_logged_in": string,
             "first_name": string,
